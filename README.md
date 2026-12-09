@@ -2,5 +2,5 @@
 
 브라우저에서 바로 즐기는 작은 사회 시뮬레이션 게임입니다. 빌드나 설치 없이 `index.html` 하나로 동작합니다.
 
-- 플레이: https://insien0417.github.io/mini-town/
+- 플레이: https://insien0417.github.io/mini_town/
 - 사용법: 위 주소를 열면 바로 시작됩니다. 파일을 내려받아 열어도 똑같이 동작합니다.
